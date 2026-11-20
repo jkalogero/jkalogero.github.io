@@ -1,10 +1,12 @@
-const publicationsData = [{
-        title: "Hierarchical Graph Metanetworks",
-        authors: "Ioannis Kalogeropoulos, Giorgos Bouritsas, Yannis Panagakis",
-        venue: "",
-        link: "",
-        bibtext: ""
-    }, {
+const publicationsData = [
+    // {
+    //     title: "Hierarchical Graph Metanetworks",
+    //     authors: "Ioannis Kalogeropoulos, Giorgos Bouritsas, Yannis Panagakis",
+    //     venue: "",
+    //     link: "",
+    //     bibtext: ""
+    // },
+    {
         title: "Metanetworks as Regulatory Operators: Learning to Edit for Requirement Compliance",
         authors: "Ioannis Kalogeropoulos, Giorgos Bouritsas, Yannis Panagakis",
         venue: "ICLR'26 AFAA Workshop",
