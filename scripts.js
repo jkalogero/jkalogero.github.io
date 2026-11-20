@@ -1,7 +1,13 @@
 const publicationsData = [{
-        title: "Metanetworks as Regulatory Operators: Learning to Edit for Requirement Compliance",
+        title: "Hierarchical Graph Metanetworks",
         authors: "Ioannis Kalogeropoulos, Giorgos Bouritsas, Yannis Panagakis",
         venue: "",
+        link: "",
+        bibtext: ""
+    }, {
+        title: "Metanetworks as Regulatory Operators: Learning to Edit for Requirement Compliance",
+        authors: "Ioannis Kalogeropoulos, Giorgos Bouritsas, Yannis Panagakis",
+        venue: "ICLR'26 AFAA Workshop",
         link: "https://arxiv.org/pdf/2512.15469",
         bibtext: "@article{kalogeropoulos2025metanetworks,\n" + "title={Metanetworks as Regulatory Operators: Learning to Edit for Requirement Compliance},\n" + "author={Kalogeropoulos, Ioannis and Bouritsas, Giorgos and Panagakis, Yannis},\n" + "journal={arXiv preprint arXiv:2512.15469},\n" + "year={2025}\n" + "}"
     }, {
@@ -14,19 +20,20 @@ const publicationsData = [{
         poster: "/projects/scalegmn/poster.pdf",
         slides: "/projects/scalegmn/slides.pdf",
         bibtext: "@article{kalogeropoulos2024scale,\n" + "title={Scale Equivariant Graph Metanetworks},\n" + "author={Kalogeropoulos, Ioannis and Bouritsas, Giorgos and Panagakis, Yannis},\n" + "journal={Advances in neural information processing systems (NeurIPS)},\n" + "year={2024}\n" + "}"
-    }, {
-        title: "MLOps meets edge computing: an edge platform with embedded intelligence towards 6G systems",
-        authors: "Nikos Psaromanolakis, Vasileios Theodorou, Dimitris Laskaratos, Ioannis Kalogeropoulos, Maria-Eleftheria Vlontzou, Eleni Zarogianni, Georgios Samaras",
-        venue: "2023 Joint European Conference on Networks and Communications & 6G Summit",
-        link: "https://ieeexplore.ieee.org/abstract/document/10188244/",
-        bibtext: "@inproceedings{psaromanolakis2023mlops,\n" + "title={MLOps meets edge computing: an edge platform with embedded intelligence towards 6G systems},\n" + "author={Psaromanolakis, Nikos and Theodorou, Vasileios and Laskaratos, Dimitris and Kalogeropoulos, Ioannis and Vlontzou, Maria-Eleftheria and Zarogianni, Eleni and Samaras, Georgios},\n" + "booktitle={2023 Joint European Conference on Networks and Communications \\& 6G Summit (EuCNC/6G Summit)},\n" + "pages={496--501}\n" + "year={2023}\n" + "organization={IEEE}\n" + "}"
-    }, {
-        title: "Edgeds: Data spaces enabled multi-access edge computing",
-        authors: "Ioannis Kalogeropoulos, Maria Eleftheria Vlontzou, Nikos Psaromanolakis, Eleni Zarogianni, Vasileios Theodorou",
-        venue: "2023 Joint European Conference on Networks and Communications & 6G Summit",
-        link: "https://ieeexplore.ieee.org/abstract/document/10188334/",
-        bibtext: "@article{kalogeropoulos2023edgeds,\n" + "title={Edgeds: Data spaces enabled multi-access edge computing},\n" + "author={Kalogeropoulos, Ioannis and Vlontzou, Maria Eleftheria and Psaromanolakis, Nikos and Zarogianni, Eleni and Theodorou, Vasileios},\n" + "booktitle={2023 Joint European Conference on Networks and Communications \\& 6G Summit (EuCNC/6G Summit)},\n" + "pages={424--529}\n" + "year={2023}\n" + "organization={IEEE}\n" + "}"
     }
+    // , {
+    //     title: "MLOps meets edge computing: an edge platform with embedded intelligence towards 6G systems",
+    //     authors: "Nikos Psaromanolakis, Vasileios Theodorou, Dimitris Laskaratos, Ioannis Kalogeropoulos, Maria-Eleftheria Vlontzou, Eleni Zarogianni, Georgios Samaras",
+    //     venue: "2023 Joint European Conference on Networks and Communications & 6G Summit",
+    //     link: "https://ieeexplore.ieee.org/abstract/document/10188244/",
+    //     bibtext: "@inproceedings{psaromanolakis2023mlops,\n" + "title={MLOps meets edge computing: an edge platform with embedded intelligence towards 6G systems},\n" + "author={Psaromanolakis, Nikos and Theodorou, Vasileios and Laskaratos, Dimitris and Kalogeropoulos, Ioannis and Vlontzou, Maria-Eleftheria and Zarogianni, Eleni and Samaras, Georgios},\n" + "booktitle={2023 Joint European Conference on Networks and Communications \\& 6G Summit (EuCNC/6G Summit)},\n" + "pages={496--501}\n" + "year={2023}\n" + "organization={IEEE}\n" + "}"
+    // }, {
+    //     title: "Edgeds: Data spaces enabled multi-access edge computing",
+    //     authors: "Ioannis Kalogeropoulos, Maria Eleftheria Vlontzou, Nikos Psaromanolakis, Eleni Zarogianni, Vasileios Theodorou",
+    //     venue: "2023 Joint European Conference on Networks and Communications & 6G Summit",
+    //     link: "https://ieeexplore.ieee.org/abstract/document/10188334/",
+    //     bibtext: "@article{kalogeropoulos2023edgeds,\n" + "title={Edgeds: Data spaces enabled multi-access edge computing},\n" + "author={Kalogeropoulos, Ioannis and Vlontzou, Maria Eleftheria and Psaromanolakis, Nikos and Zarogianni, Eleni and Theodorou, Vasileios},\n" + "booktitle={2023 Joint European Conference on Networks and Communications \\& 6G Summit (EuCNC/6G Summit)},\n" + "pages={424--529}\n" + "year={2023}\n" + "organization={IEEE}\n" + "}"
+    // }
 ];
 
 // Function to load the publications template and render the data
