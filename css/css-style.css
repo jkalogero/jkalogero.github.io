@@ -1,4 +1,9 @@
 :root {
+    --landscape-height: 4.5rem; /* sea strip at the bottom of the first screen */
+    --hero-top: 7.5rem;       /* navbar + card padding above the hero */
+    --hero-gap: 4rem;  /* space between the photo and the About text */
+    /* one centered column for the whole page: photo left edge -> About right edge */
+    --column-width: calc(880px + var(--hero-gap));
     /*--blue: #54A0FF;*/
     --blue: #295F98;
     /*--blue: #0A1A31;*/
@@ -296,9 +301,84 @@ a:active {
     padding-top: 6em !important;
 }
 
+/* First screen: photo + contacts on the left, about on the right */
+.row.hero {
+    --hero-gutter: 3.5rem; /* same space left of the photo and right of the About text */
+    position: relative;
+    max-width: calc(var(--column-width) + 2 * var(--hero-gutter));
+    margin-left: auto;
+    margin-right: auto;
+    padding-left: 0;
+    padding-right: 0;
+}
+
+
+@media (min-width: 768px) {
+    /* hero + landscape strip together fill the first screen */
+    .hero {
+        min-height: calc(100vh - var(--hero-top) - var(--landscape-height));
+        padding-bottom: 2em;
+    }
+
+    /* Shrink the photo on short screens so the sea strip stays in the first view.
+       13rem = name + role + icons under the photo + the hero's bottom padding. */
+    #portrait {
+        width: auto !important;
+        height: auto;
+        max-width: 100%;
+        max-height: clamp(220px, calc(100vh - var(--hero-top) - var(--landscape-height) - 13rem), 395px);
+    }
+
+    .row.hero > .col-md-5 {
+        padding-left: var(--hero-gutter);
+        padding-right: calc(var(--hero-gap) / 2);
+    }
+
+    .row.hero > .about-text {
+        padding-left: calc(var(--hero-gap) / 2);
+        padding-right: var(--hero-gutter);
+    }
+}
+
+.title-role {
+    color: #555555;
+    font-size: 1.15rem;
+    margin-bottom: 0.6em;
+}
+
+.scroll-cue {
+    font-size: 2em;
+    line-height: 1;
+    color: #ffffff !important;
+    text-decoration: none;
+    opacity: 0.85;
+    text-shadow: 0 1px 4px rgba(0, 0, 0, 0.4);
+    animation: cue-bounce 2s ease-in-out infinite;
+}
+
+.scroll-cue:hover {
+    opacity: 1;
+}
+
+@keyframes cue-bounce {
+    0%, 100% { transform: translateY(0); }
+    50% { transform: translateY(6px); }
+}
+
+@media (prefers-reduced-motion: reduce) {
+    .scroll-cue { animation: none; }
+}
+
+#news-section {
+    scroll-margin-top: 0.5em;
+    padding-top: 2.5em;
+}
+
 #news{
     background-color: #CDC2A578;
-    margin-top: 3em;
+    margin-top: 1.5em;
+    padding-top: 0.8em;
+    padding-bottom: 0.4em;
     border-radius: 1em;
     box-shadow: 0 10px 15px -3px rgba(0, 0, 0, 0.1), 0 4px 6px -2px rgba(0, 0, 0, 0.05) !important;
     font-size: 1.2em !important;
@@ -418,58 +498,20 @@ a:active {
 
 }
 
-.wrapper {
-		padding: 2em 0 2em 0;
-        border-radius: 0.3em;
-        margin-top: 3em !important;
-        margin-bottom: 3em !important;
-        background-attachment: fixed;
-        background-image: url("/images/syvota.jpg");
-        background-position: center center;
-        background-size: cover;
-}
-
-.wrapper header.major {
-    margin-bottom: 3em;
-}
-.content-header.photo {
-    color: #ffffff !important;
-    padding: 0;
+.landscape-divider {
+    height: var(--landscape-height);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: 0.3em;
+    background-attachment: fixed;
+    background-image: url("/images/syvota.jpg");
+    background-position: center center;
+    background-size: cover;
 }
 
 @media (max-width: 767.98px) {
-    .wrapper {
-        padding: 2em 0 2em 0;
+    .landscape-divider {
         background-image: url('/images/syvota_mini.jpg');
     }
-  }
-
-
-.contact_block {
-    margin-top: 1em;
-}
-.contact_el {
-    margin-left: 0 !important;
-    padding: 0 !important;
-}
-.contact_el a {
-    margin-left: 0 !important;
-    padding: 0 !important;
-}
-.contact_subtitle {
-    margin-top: 1em !important;
-}
-.contact_subtitle strong{
-    padding: 0 !important;
-}
-
-.contact_col{
-    margin-top: 1em !important;
-    margin-bottom: 2em !important;
-    padding: 0 !important;
-}
-.location_details {
-    list-style-type: none;
-    padding-left: 1em !important;
-
 }

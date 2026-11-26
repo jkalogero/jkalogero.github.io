@@ -1,11 +1,19 @@
 const publicationsData = [
-    // {
-    //     title: "Hierarchical Graph Metanetworks",
-    //     authors: "Ioannis Kalogeropoulos, Giorgos Bouritsas, Yannis Panagakis",
-    //     venue: "",
-    //     link: "",
-    //     bibtext: ""
-    // },
+    {
+        title: "Hierarchical Graph Metanetworks",
+        authors: "Ioannis Kalogeropoulos, Giorgos Bouritsas, Yannis Panagakis",
+        venue: "",
+        link: "http://arxiv.org/abs/2611.34726",
+        bibtext: "@misc{kalogeropoulos2026hierarchicalgraphmetanetworks,\n" +
+            "title={Hierarchical Graph Metanetworks}, \n" +
+            "author={Ioannis Kalogeropoulos and Giorgos Bouritsas and Yannis Panagakis},\n" +
+            "year={2026},\n" +
+            "eprint={2611.34726},\n" +
+            "archivePrefix={arXiv},\n" +
+            "primaryClass={cs.LG},\n" +
+            "url={https://arxiv.org/abs/2611.34726}, \n" +
+            "}"
+    },
     {
         title: "Metanetworks as Regulatory Operators: Learning to Edit for Requirement Compliance",
         authors: "Ioannis Kalogeropoulos, Giorgos Bouritsas, Yannis Panagakis",
