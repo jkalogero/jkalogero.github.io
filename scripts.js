@@ -2,16 +2,14 @@ const publicationsData = [
     {
         title: "Hierarchical Graph Metanetworks",
         authors: "Ioannis Kalogeropoulos, Giorgos Bouritsas, Yannis Panagakis",
-        venue: "",
+        venue: "International Conference on Learning Representations, ICLR 2027",
         link: "http://arxiv.org/abs/2611.34726",
-        bibtext: "@misc{kalogeropoulos2026hierarchicalgraphmetanetworks,\n" +
-            "title={Hierarchical Graph Metanetworks}, \n" +
-            "author={Ioannis Kalogeropoulos and Giorgos Bouritsas and Yannis Panagakis},\n" +
-            "year={2026},\n" +
-            "eprint={2611.34726},\n" +
-            "archivePrefix={arXiv},\n" +
-            "primaryClass={cs.LG},\n" +
-            "url={https://arxiv.org/abs/2611.34726}, \n" +
+        bibtext: "@inproceedings{kalogeropoulos2027hierarchicalgraphmetanetworks,\n" +
+            "title={Hierarchical Graph Metanetworks},\n" +
+            "author={Kalogeropoulos, Ioannis and Bouritsas, Giorgos and Panagakis, Yannis},\n" +
+            "booktitle={International Conference on Learning Representations (ICLR)},\n" +
+            "year={2027},\n" +
+            "url={https://arxiv.org/abs/2611.34726}\n" +
             "}"
     },
     {
